@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Inventario alimentos</string>
+    <string name="title_inventory">Inventario inteligente</string>
+    <string name="label_name">Nombre</string>
+    <string name="label_quantity">Cantidad</string>
+    <string name="label_expiration">Fecha vencimiento</string>
+    <string name="label_category">Categoría</string>
+    <string name="btn_add">Añadir / Guardar</string>
+    <string name="btn_update">Actualizar</string>
+    <string name="btn_clear">Limpiar</string>
+    <string name="hint_barcode">Código de barras</string>
+    <string name="btn_search_product">Buscar producto</string>
+    <string name="btn_save_product">Guardar en inventario</string>
+    <string name="btn_mock_post">Enviar POST demo</string>
+    <string name="label_product_information">Información del producto</string>
+    <string name="label_response_placeholder">Consulta un producto para ver detalles</string>
+    <string name="error_empty_fields">Todos los campos son obligatorios</string>
+    <string name="msg_item_saved">Alimento guardado correctamente</string>
+    <string name="msg_item_deleted">Alimento eliminado</string>
+    <string name="msg_item_updated">Alimento actualizado</string>
+    <string name="msg_product_saved">Producto de API guardado en inventario</string>
+    <string name="msg_post_success">POST enviado correctamente</string>
+    <string name="msg_post_fail">Error enviando POST</string>
+    <string name="msg_api_error">Error consultando API</string>
+    <string name="msg_no_product">Producto no encontrado</string>
+    <string name="msg_select_product_first">Consulta un producto antes de guardarlo</string>
+    <string name="msg_loading">Cargando…</string>
+    <string name="msg_enter_barcode">Ingresa un código de barras</string>
+    <string name="placeholder_no_expiration">Sin fecha</string>
+    <string name="label_api_section">Consulta OpenFoodFacts</string>
+    <string name="label_post_demo">POST demo (reqres.in)</string>
+    <string name="content_desc_product_image">Imagen del producto consultado</string>
+    <string name="dialog_delete_title">Eliminar alimento</string>
+    <string name="dialog_delete_message">¿Deseas eliminar este alimento?</string>
+    <string name="dialog_delete_positive">Eliminar</string>
+    <string name="dialog_delete_negative">Cancelar</string>
+</resources>
